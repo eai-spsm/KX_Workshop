@@ -1,7 +1,7 @@
-const int analogInPin = 13;   // Analog input pin that the EMG sensor is attached to
-const int analogOutPin = 12;  // Analog output pin that the LED is attached to
-const int motorInput1 = 27;   // IN1 on L298N motor driver
-const int motorInput2 = 26;   // IN2 on L298N motor driver
+const int analogInPin = 12;   // Analog input pin that the EMG sensor is attached to
+const int analogOutPin = 13;  // Analog output pin that the LED is attached to
+const int motorInput1 = 26;   // IN1 on L298N motor driver
+const int motorInput2 = 27;   // IN2 on L298N motor driver
 //const int motorEnable = 25;   // ENA pin (PWM for speed control)
 
 // Set up EMG baseline
